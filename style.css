@@ -787,3 +787,46 @@ footer {
         font-size: 65px;
     }
 }
+
+
+.hero-photo {
+    width: min(440px, 42%);
+    padding: 10px;
+    position: relative;
+    background: linear-gradient(
+        135deg,
+        #f7e8bd,
+        #b58b48,
+        #fff1c9,
+        #a77b3c
+    );
+    box-shadow:
+        0 15px 40px rgba(75, 54, 28, 0.20),
+        0 0 0 5px rgba(255, 255, 255, 0.65);
+}
+
+.hero-photo::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px solid rgba(255, 248, 225, 0.9);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.hero-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #fff9ed;
+}
+
+/* ADAPTAÇÃO PARA TELEMÓVEIS */
+@media (max-width: 768px) {
+    .hero-photo {
+        width: min(330px, 85%);
+        margin: 0 auto;
+    }
+}

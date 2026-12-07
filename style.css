@@ -873,3 +873,31 @@ footer {
         background-position: 200% center;
     }
 }
+
+.music-play {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #c6a15b;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #fff8e8, #e8d3a2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(160, 125, 55, 0.2);
+}
+
+/* Símbolo de play */
+.music-play::before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-left: 12px solid #94702f;
+    margin-left: 4px;
+}
+
+.music-play:hover {
+    transform: scale(1.06);
+}

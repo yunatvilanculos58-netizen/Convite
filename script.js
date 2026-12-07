@@ -132,7 +132,7 @@ playButton.addEventListener("click", async function() {
     } else {
 
         music.pause();
-        playButton.textContent = "▶";
+        
 
     }
 

@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite de Casamento | Aline & Mateus</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ABERTURA -->
+    
+<header class="hero">
+
+    <div class="hero-layout">
+
+        <div class="hero-photo">
+            <img src="noivos.jpeg" alt="Fotografia dos noivos">
+        </div>
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+               
+            </p>
+
+            <h1> Paulete <span> & </span> Arlindo </h1>
+
+            <p class="date">30 | Janeiro | 2027</p>
+
+            <div class="heart-divider">♥</div>
+
+            <p class="hero-phrase">
+               "Para que todos vejam, e saibam, e considerem, e juntamente entendam que a mão do Senhor fez isto, e o Santo de Israel o criou"
+                <br>
+                <span>Isaias 41:20</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+    <!-- PESQUISA DO CONVIDADO -->
+    <section class="welcome-section">
+
+        <div class="welcome-title">
+            <h2>SEJA BEM-VINDO!</h2>
+            <span>♥</span>
+            <p>Digite o seu nome para aceder ao seu convite.</p>
+        </div>
+
+        <form id="guestForm" class="search-form">
+
+            <input
+                type="text"
+                id="guestName"
+                placeholder="Ex: Família Silva"
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit">
+                ACEDER AO MEU CONVITE <span>›</span>
+            </button>
+
+            <p id="searchMessage" class="search-message"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- CONVITE PERSONALIZADO -->
+    <main id="invitation" class="invitation hidden">
+
+        <section class="details-card">
+
+            <div class="personal-message">
+
+                <h2>CONVITE ESPECIAL</h2>
+                <div class="heart-divider">♥</div>
+
+                <p>Com a benção de Deus convidamos o/a senhor/a</p>
+
+                <h3 id="displayName">Família Silva</h3>
+
+                <p id="displayMessage">
+                    a participar da celebracao do nosso enlace matrimonial.
+                </p>
+
+                <p>
+                   
+                </p>
+
+                <h3 class="couple-signature">Paulete & Arlindo</h3>
+
+            </div>
+
+
+            <div class="event-details">
+
+                <h2>Programa</h2>
+
+                <div class="detail-item">
+                    <span class="detail-icon">♧</span>
+                    <div>
+                        <strong>11h</strong>
+                        <p>Igreja Universal do Reino de Deus</p>
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-icon">◷</span>
+                    <div>
+                        <strong>12h30</strong>
+                        <p>Registo Civil - Ilulifemo Resort, Chonguene</p>
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-icon">♙</span>
+                    <div>
+                        <strong>13h00</strong>
+                        <p>Sessao de fotos</p>
+                        <p>Ilulifemo Resort</p>
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <span class="detail-icon">♧</span>
+                    <div>
+                        <strong>14h00</strong>
+                        <p>Copo de Agua</p>
+                        <p>Ilulifemo Resort</p>
+                    </div>
+                </div>
+
+
+                <!-- MESA E LUGARES -->
+                <div class="reservation">
+
+                    <div class="reservation-box">
+                        <small>SUA MESA</small>
+                        <strong id="tableNumber">08</strong>
+                        <span id="tableName">Bodas de Papel</span>
+                    </div>
+
+                    <div class="reservation-box">
+                        <small>LUGARES RESERVADOS</small>
+                        <strong id="seatCount">04 pessoas</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MÚSICA E MENSAGEM -->
+        <section class="music-message">
+
+            <div class="music-section">
+
+                <h2>NOSSA MÚSICA</h2>
+
+                <div class="music-player">
+
+                    <div class="music-cover">
+                        <img src="noivos.jpeg" alt="Fotografia dos noivos">
+                    </div>
+
+                    <div class="music-info">
+                        <strong>Bondade de Deus</strong>
+                        <span>Isaias Saad</span>
+
+                        <audio id="coupleMusic" src="musica.mp4"></audio>
+
+                        <div class="music-controls">
+                            <button id="playMusic" type="button" aria-label="Reproduzir música">▶</button>
+                            <input type="range" id="musicProgress" value="0" min="0" max="100">
+                            <span id="musicTime">0:00</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="special-message">
+
+                <h2>Observacoes do casal</h2>
+
+                <div class="quote">
+                    <span>“</span>
+
+                    <p>
+                        Como é do conhecimento de todos, celebramos 25 anos de casamento e, ao longo desta caminhada, conseguimos conquistar o essencial para a nossa vida familiar.
+
+                     A sua presença já é, por si só, um grande presente para nós. Contudo, caso deseje oferecer-nos uma lembrança, gostaríamos que, preferencialmente, fosse em numerário, num envelope, no valor que seria destinado à compra de um presente.
+
+                     Se já tiver adquirido algum presente, receberemos com igual carinho e gratidão.
+                    </p>
+
+                    <span class="quote-end">”</span>
+                </div>
+
+                <p class="with-love">Com carinho,</p>
+                <h3>Paulete & Arlindo</h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARROSSEL INFINITO -->
+        <section class="gallery-section">
+
+            <h2>NOSSOS MOMENTOS</h2>
+
+            <p>Pequenos instantes, grandes lembranças...</p>
+
+            <div class="carousel">
+
+                <div class="carousel-track">
+
+                    <img src="1.jpeg" alt="Momento dos noivos">
+                    <img src="2.jpeg" alt="Momento dos noivos">
+                    <img src="3.jpeg" alt="Momento dos noivos">
+                    <img src="4.jpeg" alt="Momento dos noivos">
+                    <img src="5.jpeg" alt="Momento dos noivos">
+
+                    <!-- DUPLICAÇÃO PARA MOVIMENTO INFINITO -->
+                    <img src="1.jpeg" alt="">
+                    <img src="2.jpeg" alt="">
+                    <img src="3.jpeg" alt="">
+                    <img src="4.jpeg" alt="">
+                    <img src="5.jpeg" alt="">
+
+                </div>
+
+            </div>
+
+            <p class="gallery-phrase">
+                O amor se eterniza nos detalhes.
+            </p>
+
+        </section>
+
+
+        <!-- CONFIRMAÇÃO -->
+        <section class="confirmation">
+
+            <h2>CONFIRMAÇÃO DE PRESENÇA</h2>
+
+            <p>Para confirmar a sua presença, entre em contacto:</p>
+
+            <div class="contact-buttons">
+
+                <a href="https://wa.me/258878624247" target="_blank">
+                    WhatsApp | Paulete
+                </a>
+
+                <a href="https://wa.me/258875049279" target="_blank">
+                    WhatsApp | Arlindo
+                </a>
+
+            </div>
+
+            <p class="final-message">
+                A SUA PRESENÇA É O NOSSO MAIOR PRESENTE! ♥
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        Com amor, Paulete & Arlindo ♥
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+ <header class="hero">
+
+        <div class="hero-image"></div>
+
+        <div class="hero-content">
+            <p class="eyebrow">
+                COM MUITA ALEGRIA, CONVIDAMOS VOCÊ E SUA FAMÍLIA
+                PARA CELEBRAR O NOSSO CASAMENTO.
+            </p>
+
+            <h1>Aline <span>&</span> Mateus</h1>
+
+            <p class="date">17 | AGOSTO | 2025</p>
+
+            <div class="heart-divider">♥</div>
+
+            <p class="hero-phrase">
+                Um novo capítulo da nossa história<br>
+                <span>está prestes a começar...</span>
+            </p>
+        </div>
+
+    </header>

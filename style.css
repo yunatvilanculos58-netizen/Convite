@@ -830,3 +830,20 @@ footer {
         margin: 0 auto;
     }
 }
+
+.gold-branch {
+    width: 60px;
+    height: auto;
+    object-fit: contain;
+    vertical-align: middle;
+    opacity: 0.9;
+    margin: 0 8px;
+    filter: drop-shadow(0 2px 3px rgba(150, 115, 45, 0.18));
+}
+
+@media (max-width: 600px) {
+    .gold-branch {
+        width: 28px;
+    }
+}
+

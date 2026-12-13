@@ -1,170 +1,402 @@
 
-// ====================================
-// 1. LISTA DE CONVIDADOS (DEMONSTRAÇÃO)
-// ====================================
+/* ==========================================
+   CONVITE DIGITAL DE PAULETE & ARLINDO
+   Sistema de pesquisa de convidados
+   ========================================== */
+
+// LISTA DE CONVIDADOS
 
 const guests = [
-    {
-        name: "Família Silva",
-        message: "É com imensa alegria que convidamos vocês para compartilhar connosco um dos dias mais importantes das nossas vidas.",
-        table: "08",
-        tableName: "Bodas de Papel",
-        seats: 4
-    },
-    {
-        name: "Maria Manuel",
-        message: "a participar da celebracao do nosso enlace matrimonial.",
-        table: "03",
-        tableName: "Jardim das Rosas",
-        seats: 1
-    },
-    {
-        name: "João Pedro",
-        message: "Preparamos este dia com muito carinho e esperamos poder partilhá-lo consigo!",
-        table: "12",
-        tableName: "Amor Eterno",
-        seats: 2
-    }
+  // BODAS DE PAPEL
+  { name: "Hermenegildo Cuna", displayName: "Hermenegildo Cuna e esposa", table: "Bodas de Papel", seats: 2 },
+  { name: "Martina Cuna", displayName: "Martina Cuna e esposo", table: "Bodas de Papel", seats: 2 },
+  { name: "Natercia Cuna", displayName: "Natercia Cuna e esposo", table: "Bodas de Papel", seats: 2 },
+  { name: "Arao Cuna", displayName: "Arao Cuna e esposa", table: "Bodas de Papel", seats: 2 },
+  { name: "Angelica Cuna", displayName: "Angelica Cuna", table: "Bodas de Papel", seats: 1 },
+  { name: "Benigna Cuna", displayName: "Benigna Cuna", table: "Bodas de Papel", seats: 1 },
+
+  // BODAS DE OURO
+  { name: "Lurdes Alface", displayName: "Lurdes Alface e esposo", table: "Bodas de Ouro", seats: 2 },
+  { name: "Wiliamo Alface", displayName: "Wiliamo Alface e esposa", table: "Bodas de Ouro", seats: 2 },
+  { name: "Esmeralda Alface", displayName: "Esmeralda Alface e esposo", table: "Bodas de Ouro", seats: 2 },
+  { name: "Mariana Alface", displayName: "Mariana Alface e esposo", table: "Bodas de Ouro", seats: 2 },
+  { name: "Augusto Alface", displayName: "Augusto Alface", table: "Bodas de Ouro", seats: 1 },
+
+  // BODAS DE ALGODÃO
+  { name: "Ilda Cuna", displayName: "Ilda Cuna e esposo", table: "Bodas de Algodão", seats: 2 },
+  { name: "Crimildo Cuna", displayName: "Crimildo Cuna e esposa", table: "Bodas de Algodão", seats: 2 },
+  { name: "Alfeu Cuna", displayName: "Alfeu Cuna e esposa", table: "Bodas de Algodão", seats: 2 },
+  { name: "Helio Nganhane", displayName: "Helio Nganhane e esposa", table: "Bodas de Algodão", seats: 2 },
+  { name: "Helena", displayName: "Helena e esposo", table: "Bodas de Algodão", seats: 2 },
+
+  // BODAS DE PERFUME
+  { name: "Antony Fortunato", displayName: "Antony Fortunato e esposa", table: "Bodas de Perfume", seats: 2 },
+  { name: "Paulo Tenente", displayName: "Paulo Tenente e esposa", table: "Bodas de Perfume", seats: 2 },
+  { name: "Delbio", displayName: "Delbio e esposa", table: "Bodas de Perfume", seats: 2 },
+  { name: "Gratendo ", displayName: "Gratendo e esposa", table: "Bodas de Perfume", seats: 2 },
+
+  // BODAS DE MADEIRA
+  { name: "Mama Atalia", displayName: "Mama Atalia e acompanhante", table: "Bodas de Madeira", seats: 2 },
+  { name: "Almina", displayName: "Tia Almina", table: "Bodas de Madeira", seats: 1 },
+  { name: "Pascualina", displayName: "Tia Pascualina", table: "Bodas de Madeira", seats: 1 },
+  { name: "Anita", displayName: "Anita", table: "Bodas de Madeira", seats: 1 },
+  { name: "Jao Batista", displayName: "Jao Batista e esposa", table: "Bodas de Madeira", seats: 2 },
+  { name: "Isabel", displayName: "Tia Isabel", table: "Bodas de Madeira", seats: 1 },
+
+  // BODAS DE LATÃO OU LÃ
+  { name: "Pastor Max", displayName: "Pastor Max e esposa", table: "Bodas de Latão ou Lã", seats: 2 },
+  { name: "Violeta", displayName: "Violeta e esposo", table: "Bodas de Latão ou Lã", seats: 2 },
+  { name: "Sengo", displayName: "Sengo e esposa", table: "Bodas de Latão ou Lã", seats: 2 },
+  { name: "Maria", displayName: "Maria", table: "Bodas de Latão ou Lã", seats: 1 },
+  { name: "Gabriel", displayName: "Gabriel", table: "Bodas de Latão ou Lã", seats: 1 },
+  { name: "Constancio Cucu", displayName: "Constancio Cucu e esposa", table: "Bodas de Latão ou Lã", seats: 2 },
+
+  // BODAS DE BARRO
+  { name: "Paulino Nhancale", displayName: "Paulino Nhancale e esposa", table: "Bodas de Barro", seats: 2 },
+  { name: "Mindu", displayName: "Mindu e esposa", table: "Bodas de Barro", seats: 2 },
+  { name: "Victorino Macuacua", displayName: "Victorino Macuacua e esposa", table: "Bodas de Barro", seats: 2 },
+  { name: "Ilidio", displayName: "Ilidio e esposa", table: "Bodas de Barro", seats: 2 },
+  { name: "Edite", displayName: "Edite", table: "Bodas de Barro", seats: 1 },
+
+  // BODAS DE CERÂMICA
+  { name: "Junior", displayName: "Junior e esposa", table: "Bodas de Cerâmica", seats: 2 },
+  { name: "Enoque", displayName: "Enoque e esposa", table: "Bodas de Cerâmica", seats: 2 },
+  { name: "Lucas Chiluvane", displayName: "Lucas Chiluvane e esposa", table: "Bodas de Cerâmica", seats: 2 },
+  { name: "Flora", displayName: "Flora e esposo", table: "Bodas de Cerâmica", seats: 2 },
+  { name: "Macia", displayName: "Macia e esposa", table: "Bodas de Cerâmica", seats: 2 },
+
+  // BODAS DE ESTANHO
+  { name: "Carmelio", displayName: "Carmelio e esposa", table: "Bodas de Estanho", seats: 2 },
+  { name: "Catia", displayName: "Catia e esposo", table: "Bodas de Estanho", seats: 2 },
+  { name: "Madrinha", displayName: "Madrinha e Padrinho", table: "Bodas de Estanho", seats: 2 },
+  { name: "Terezinha", displayName: "Terezinha e esposo", table: "Bodas de Estanho", seats: 2 },
+
+  // BODAS DE AÇO
+  { name: "Angelo Naene", displayName: "Angelo Naene e esposa", table: "Bodas de Aço", seats: 2 },
+  { name: "Americo Macamo", displayName: "Americo Macamo e esposa", table: "Bodas de Aço", seats: 2 },
+  { name: "Rosita Novele", displayName: "Rosita Novele e esposo", table: "Bodas de Aço", seats: 2 },
+  { name: "Alcino", displayName: "Alcino e esposa", table: "Bodas de Aço", seats: 2 },
+  { name: "Mario Saute", displayName: "Mario Saute e esposa", table: "Bodas de Aço", seats: 2 },
+
+  // BODAS DE SEDA
+  { name: "Litos Caitano", displayName: "Litos Caitano e esposa", table: "Bodas de Seda", seats: 2 },
+  { name: "Anabela", displayName: "Anabela e esposo", table: "Bodas de Seda", seats: 2 },
+  { name: "Ricardina", displayName: "Ricardina", table: "Bodas de Seda", seats: 1 },
+  { name: "Franciosa", displayName: "Franciosa e esposo", table: "Bodas de Seda", seats: 2 },
+  { name: "Eldio", displayName: "Eldio e esposa", table: "Bodas de Seda", seats: 2 },
+  { name: "Mariamo", displayName: "Mariamo", table: "Bodas de Seda", seats: 1 },
+
+  // BODAS DE LINHO
+  { name: "Dulce", displayName: "Dulce", table: "Bodas de Linho", seats: 1 },
+  { name: "Itelvina", displayName: "Itelvina", table: "Bodas de Linho", seats: 1 },
+  { name: "Eulalia", displayName: "Eulalia e esposo", table: "Bodas de Linho", seats: 2 },
+  { name: "Epifania", displayName: "Epifania e esposo", table: "Bodas de Linho", seats: 2 },
+  { name: "Samima", displayName: "Samima", table: "Bodas de Linho", seats: 1 },
+  { name: "Jonatas", displayName: "Jonatas", table: "Bodas de Linho", seats: 1 },
+  { name: "Daniel", displayName: "Daniel", table: "Bodas de Linho", seats: 1 },
+  { name: "Rabeca", displayName: "Rabeca", table: "Bodas de Linho", seats: 1 },
+
+  // BODAS DE MARFIM
+  { name: "Adelia Cuna", displayName: "Adelia Cuna e esposo", table: "Bodas de Marfim", seats: 2 },
+  { name: "Artur Cuna", displayName: "Artur e esposa", table: "Bodas de Marfim", seats: 2 },
+  { name: "Alvaro Cuna", displayName: "Alvaro e esposa", table: "Bodas de Marfim", seats: 2 },
+  { name: "Edney Cuna", displayName: "Rodney e esposa", table: "Bodas de Marfim", seats: 2 },
+  { name: "Angelica Bulha", displayName: "Angelica", table: "Bodas de Marfim", seats: 1 },
+  { name: "Ilidio Fenias Cuna", displayName: "Papaito", table: "Bodas de Marfim", seats: 1 },
+
+  // BODAS DE CRISTAL
+  { name: "Armandinho Cuna", displayName: "Armandinho Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
+  { name: "Arsenio Cuna", displayName: "Arsenio Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
+  { name: "Emilia", displayName: "Emilia Cuna", table: "Bodas de Cristal", seats: 1 },
+  { name: "Aurora Cuna", displayName: "Aurora Cuna e esposo", table: "Bodas de Cristal", seats: 2 },
+  { name: "Dalas Cuna", displayName: "Dalas Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
+
+  // BODAS DE TURMALINA
+  { name: "Erminio Cuna", displayName: "Erminio Cuna", table: "Bodas de Turmalina", seats: 1 },
+  { name: "Pedro", displayName: "Pedro", table: "Bodas de Turmalina", seats: 1 },
+
+  // BODAS DE ROSAS
+  { name: "Ermelinda", displayName: "Ermelinda e esposo", table: "Bodas de Rosas", seats: 6 },
+
+  // BODAS DE TURQUESA
+  { name: "Joao Cabral", displayName: "Joao Cabral e esposa", table: "Bodas de Turquesa", seats: 2 },
+  { name: "Reginaldo Madede", displayName: "Reginaldo Madede e esposa", table: "Bodas de Turquesa", seats: 2 },
+  { name: "Aidante Malaze", displayName: "Aidante e esposa", table: "Bodas de Turquesa", seats: 2 },
+  { name: "Arsenio Cumbe", displayName: "Arsenio e esposa", table: "Bodas de Turquesa", seats: 2 },
+  { name: "Carmelia Sandra", displayName: "Carmelia Sandra e esposo", table: "Bodas de Turquesa", seats: 2 },
+
+  // BODAS DE CRETONE
+  { name: "Fernando", displayName: "Fernando e esposa", table: "Bodas de Cretone", seats: 2 },
+  { name: "Nina", displayName: "Nina e esposo", table: "Bodas de Cretone", seats: 2 },
+  { name: "Vania", displayName: "Vania e esposo", table: "Bodas de Cretone", seats: 2 },
+  { name: "Joana", displayName: "Joana", table: "Bodas de Cretone", seats: 1 },
+  { name: "Alcinda", displayName: "Alcinda", table: "Bodas de Cretone", seats: 1 },
+
+  // BODAS DE PORCELANA
+  { name: "Americo Macamo", displayName: "Americo Macamo e esposa", table: "Bodas de Porcelana", seats: 6 },
+  { name: "Mateus Titos", displayName: "Mateus e esposa", table: "Bodas de Porcelana", seats: 2 },
+  { name: "Flavia Mate", displayName: "Flavia Mate", table: "Bodas de Porcelana", seats: 1 },
+  { name: "Odete Dingane", displayName: "Odete Dingane", table: "Bodas de Porcelana", seats: 1 },
+
+  // BODAS DE ZIRCÃO
+  { name: "Josue", displayName: "Josue", table: "Bodas de Zircão", seats: 1 },
+  { name: "Vander", displayName: "Vander", table: "Bodas de Zircão", seats: 1 },
+  { name: "Lino", displayName: "Lino e esposa", table: "Bodas de Zircão", seats: 2 },
+  { name: "Fedinho", displayName: "Fedinho e esposa", table: "Bodas de Zircão", seats: 2 },
+  { name: "Edinho", displayName: "Edinho e esposa", table: "Bodas de Zircão", seats: 2 },
+  { name: "Filimao", displayName: "Filimao", table: "Bodas de Zircão", seats: 1 },
+  { name: "Amacio", displayName: "Amacio", table: "Bodas de Zircão", seats: 1 },
+
+  // BODAS DE OPALA
+  { name: "Elton", displayName: "Elton e esposa", table: "Bodas de Opala", seats: 2 },
+  { name: "Monica", displayName: "Monica", table: "Bodas de Opala", seats: 1 },
+  { name: "Vina", displayName: "Vina", table: "Bodas de Opala", seats: 1 },
+  { name: "Ivanilson", displayName: "Namorado Ivanilson", table: "Bodas de Opala", seats: 1 },
+  { name: "Melissa", displayName: "Melissa e esposo", table: "Bodas de Opala", seats: 2 },
+  { name: "Gloria", displayName: "Gloria e esposo", table: "Bodas de Opala", seats: 2 },
+  { name: "Nordino", displayName: "Nordino", table: "Bodas de Opala", seats: 1 }
 ];
 
+// ==========================================
+// NORMALIZAÇÃO DOS NOMES
+// ==========================================
 
-// ====================================
-// 2. PESQUISA DO CONVIDADO
-// ====================================
+function normalizeName(value) {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Procura por nomes abreviados ou nomes completos.
+// Exemplo: "Yunat Ricardo Vilanculos"
+// encontra "Yunat Vilanculos".
+
+function findGuestMatches(searchValue) {
+  const query = normalizeName(searchValue);
+
+  if (!query) return [];
+
+  const queryWords = query.split(" ");
+
+  return guests.filter(guest => {
+    const registeredName = normalizeName(guest.name);
+    const registeredWords = registeredName.split(" ");
+
+    // Correspondência exacta
+    if (query === registeredName) return true;
+
+    // Pesquisa de uma palavra, como "Yunat"
+    if (queryWords.length === 1) {
+      return registeredWords.some(word =>
+        word.startsWith(query)
+      );
+    }
+
+    // Todos os nomes registados aparecem na pesquisa.
+    // Permite nomes intermédios adicionais.
+    const allRegisteredWordsIncluded = registeredWords.every(word =>
+      queryWords.some(queryWord =>
+        queryWord === word ||
+        (queryWord.length === 1 && word.startsWith(queryWord))
+      )
+    );
+
+    if (allRegisteredWordsIncluded) return true;
+
+    // Permite pesquisar pelo apelido e por outro nome,
+    // mesmo quando o nome intermédio não está registado.
+    const lastRegisteredName = registeredWords[registeredWords.length - 1];
+    const lastQueryName = queryWords[queryWords.length - 1];
+
+    const lastNameMatches =
+      lastRegisteredName === lastQueryName ||
+      lastRegisteredName.startsWith(lastQueryName);
+
+    const firstNameMatches = registeredWords[0] === queryWords[0];
+
+    return firstNameMatches && lastNameMatches;
+  });
+}
+
+// ==========================================
+// ELEMENTOS HTML
+// ==========================================
 
 const guestForm = document.getElementById("guestForm");
-const guestInput = document.getElementById("guestName");
+const guestNameInput = document.getElementById("guestName");
 const searchMessage = document.getElementById("searchMessage");
 const invitation = document.getElementById("invitation");
 
-function normalizeName(name) {
-    return name
-        .trim()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/\s+/g, " ")
-        .toLowerCase();
+// ==========================================
+// MOSTRAR CONVITE
+// ==========================================
+
+function showGuest(guest) {
+  document.getElementById("displayName").textContent = guest.displayName;
+
+  document.getElementById("tableNumber").textContent = "—";
+
+  document.getElementById("tableName").textContent = guest.table;
+
+  document.getElementById("seatCount").textContent =
+    `${String(guest.seats).padStart(2, "0")} ${
+      guest.seats === 1 ? "lugar" : "lugares"
+    }`;
+
+  searchMessage.textContent = "";
+
+  invitation.classList.remove("hidden");
+
+  invitation.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
 }
 
-guestForm.addEventListener("submit", function(event) {
+// ==========================================
+// PESQUISA DE CONVIDADOS
+// ==========================================
 
-    event.preventDefault();
+guestForm?.addEventListener("submit", function(event) {
+  event.preventDefault();
 
-    const enteredName = normalizeName(guestInput.value);
+  const searchedName = guestNameInput.value.trim();
 
-    const guest = guests.find(person =>
-        normalizeName(person.name) === enteredName
-    );
+  if (!searchedName) {
+    searchMessage.textContent = "Por favor, escreva o seu nome.";
+    invitation.classList.add("hidden");
+    return;
+  }
 
-    if (guest) {
+  const matches = findGuestMatches(searchedName);
 
-        // Apresentar informações personalizadas
+  invitation.classList.add("hidden");
+  searchMessage.textContent = "";
 
-        document.getElementById("displayName").textContent = guest.name;
+  if (matches.length === 0) {
+    searchMessage.textContent =
+      "Nome não encontrado. Verifique a escrita ou contacte os noivos.";
+    return;
+  }
 
-        document.getElementById("displayMessage").textContent =
-            guest.message;
+  if (matches.length === 1) {
+    showGuest(matches[0]);
+    return;
+  }
 
-        document.getElementById("tableNumber").textContent =
-            guest.table;
+  searchMessage.textContent =
+    "Encontrámos mais de um convidado. Seleccione a mesa correspondente:";
 
-        document.getElementById("tableName").textContent =
-            guest.tableName;
+  const choices = document.createElement("div");
+  choices.className = "guest-choices";
 
-        document.getElementById("seatCount").textContent =
-            `${String(guest.seats).padStart(2, "0")} pessoas`;
+  matches.forEach(guest => {
+    const button = document.createElement("button");
 
-        searchMessage.textContent = "Convite encontrado! Seja bem-vindo.";
-        searchMessage.style.color = "#65834e";
+    button.type = "button";
+    button.textContent = guest.table;
 
-        invitation.classList.remove("hidden");
+    button.addEventListener("click", function() {
+      showGuest(guest);
+    });
 
-        setTimeout(() => {
-            invitation.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-        }, 150);
+    choices.appendChild(button);
+  });
 
-    } else {
-
-        invitation.classList.add("hidden");
-
-        searchMessage.textContent =
-            "Não encontramos esse nome. Verifique a escrita ou contacte os noivos.";
-
-        searchMessage.style.color = "#a33d35";
-    }
-
+  searchMessage.appendChild(choices);
 });
 
+// ==========================================
+// LEITOR DE MÚSICA
+// ==========================================
 
-// ====================================
-// 3. LEITOR DE MÚSICA
-// ====================================
-
-const music = document.getElementById("coupleMusic");
-const playButton = document.getElementById("playMusic");
-const progress = document.getElementById("musicProgress");
+const coupleMusic = document.getElementById("coupleMusic");
+const playMusicButton = document.getElementById("playMusic");
+const musicProgress = document.getElementById("musicProgress");
 const musicTime = document.getElementById("musicTime");
 
 function formatTime(seconds) {
+  if (!Number.isFinite(seconds)) return "0:00";
 
-    if (!Number.isFinite(seconds)) return "0:00";
+  const minutes = Math.floor(seconds / 60);
+  const remainingSeconds = Math.floor(seconds % 60);
 
-    const minutes = Math.floor(seconds / 60);
-    const remainingSeconds = Math.floor(seconds % 60);
-
-    return `${minutes}:${String(remainingSeconds).padStart(2, "0")}`;
+  return `${minutes}:${String(remainingSeconds).padStart(2, "0")}`;
 }
 
-playButton.addEventListener("click", async function() {
+// Reproduzir e pausar
 
-    if (music.paused) {
+playMusicButton?.addEventListener("click", async function() {
+  if (!coupleMusic) return;
 
-        try {
-            await music.play();
-            playButton.textContent = "Ⅱ";
-        } catch (error) {
-            musicTime.textContent = "Não foi possível reproduzir";
-        }
+  if (coupleMusic.paused) {
+    try {
+      await coupleMusic.play();
 
-    } else {
+      playMusicButton.textContent = "Ⅱ";
+      playMusicButton.setAttribute("aria-label", "Pausar música");
 
-        music.pause();
-        
-
+    } catch (error) {
+      if (musicTime) {
+        musicTime.textContent = "Não foi possível reproduzir a música.";
+      }
     }
 
+  } else {
+    coupleMusic.pause();
+
+    playMusicButton.textContent = "▶";
+    playMusicButton.setAttribute("aria-label", "Reproduzir música");
+  }
 });
 
-music.addEventListener("timeupdate", function() {
+// Actualizar progresso da música
 
-    if (!music.duration) return;
+coupleMusic?.addEventListener("timeupdate", function() {
+  if (!coupleMusic.duration) return;
 
-    progress.value = (music.currentTime / music.duration) * 100;
+  if (musicProgress) {
+    musicProgress.value =
+      (coupleMusic.currentTime / coupleMusic.duration) * 100;
+  }
 
+  if (musicTime) {
     musicTime.textContent =
-        `${formatTime(music.currentTime)} / ${formatTime(music.duration)}`;
-
+      `${formatTime(coupleMusic.currentTime)} / ${formatTime(coupleMusic.duration)}`;
+  }
 });
 
-progress.addEventListener("input", function() {
+// Carregamento da música
 
-    if (!music.duration) return;
-
-    music.currentTime = (progress.value / 100) * music.duration;
-
+coupleMusic?.addEventListener("loadedmetadata", function() {
+  if (musicTime) {
+    musicTime.textContent =
+      `0:00 / ${formatTime(coupleMusic.duration)}`;
+  }
 });
 
-music.addEventListener("ended", function() {
+// Quando a música termina
 
-    playButton.textContent = "▶";
+coupleMusic?.addEventListener("ended", function() {
+  if (playMusicButton) {
+    playMusicButton.textContent = "▶";
+    playMusicButton.setAttribute("aria-label", "Reproduzir música");
+  }
 
+  if (musicProgress) {
+    musicProgress.value = 0;
+  }
 });
 
-music.addEventListener("loadedmetadata", function() {
+// Permitir avançar ou recuar na música
 
-    musicTime.textContent = `0:00 / ${formatTime(music.duration)}`;
+musicProgress?.addEventListener("input", function() {
+  if (!coupleMusic || !coupleMusic.duration) return;
 
+  coupleMusic.currentTime =
+    (Number(musicProgress.value) / 100) * coupleMusic.duration;
 });

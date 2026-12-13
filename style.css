@@ -1,4 +1,6 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+
 :root {
     --gold: #a96828;
     --gold-light: #d9ad75;
@@ -900,4 +902,24 @@ footer {
 
 .music-play:hover {
     transform: scale(1.06);
+}
+
+/* Caligrafia mais legível para os nomes dos noivos */
+
+.hero h1 {
+    font-family: "Allura", cursive !important;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.25;
+}
+
+.hero h1 span {
+    font-family: "Allura", cursive !important;
+}
+
+/* Ajuste para telemóveis */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 65px;
+    }
 }

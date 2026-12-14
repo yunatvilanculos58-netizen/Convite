@@ -923,3 +923,50 @@ footer {
         font-size: 65px;
     }
 }
+
+/* Ícones SVG elegantes do programa */
+
+.detail-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a7834f;
+    background: rgba(217, 173, 117, 0.10);
+    border: 1px solid #ead3ba;
+    border-radius: 50%;
+}
+
+.detail-icon svg {
+    width: 25px;
+    height: 25px;
+    display: block;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* Horários do programa */
+.detail-item strong {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #a7834f;
+}
+
+/* Tipografia elegante dos horários */
+.detail-item strong {
+    font-family: "Allura", cursive;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #a7834f;
+}
+

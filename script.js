@@ -7,6 +7,8 @@
 // LISTA DE CONVIDADOS
 
 const guests = [
+
+
   // BODAS DE PAPEL
   { name: "Hermenegildo Cuna", displayName: "Hermenegildo Cuna e esposa", table: "Bodas de Papel", seats: 2 },
   { name: "Martina Cuna", displayName: "Martina Cuna e esposo", table: "Bodas de Papel", seats: 2 },
@@ -32,129 +34,143 @@ const guests = [
   // BODAS DE PERFUME
   { name: "Antony Fortunato", displayName: "Antony Fortunato e esposa", table: "Bodas de Perfume", seats: 2 },
   { name: "Paulo Tenente", displayName: "Paulo Tenente e esposa", table: "Bodas de Perfume", seats: 2 },
-  { name: "Delbio", displayName: "Delbio e esposa", table: "Bodas de Perfume", seats: 2 },
+  { name: "Delbio Anselmo Zandamela", displayName: "Delbio Anselmo Zandamela e esposa", table: "Bodas de Perfume", seats: 2 },
   { name: "Gratendo ", displayName: "Gratendo e esposa", table: "Bodas de Perfume", seats: 2 },
+  { name: "Juan Miguel ", displayName: "Juan Miguel", table: "Bodas de Perfume", seats: 2 },
+  { name: "Yowelvis Liano Liano ", displayName: "Yowelvis Liano Liano", table: "Bodas de Perfume", seats: 2 },
 
   // BODAS DE MADEIRA
   { name: "Mama Atalia", displayName: "Mama Atalia e acompanhante", table: "Bodas de Madeira", seats: 2 },
   { name: "Almina", displayName: "Tia Almina", table: "Bodas de Madeira", seats: 1 },
-  { name: "Pascualina", displayName: "Tia Pascualina", table: "Bodas de Madeira", seats: 1 },
-  { name: "Anita", displayName: "Anita", table: "Bodas de Madeira", seats: 1 },
+  { name: "Pascualina", displayName: "Pascualina", table: "Bodas de Madeira", seats: 1 },
+  { name: "Cristina Chongo", displayName: "Cristina Chongo e esposo", table: "Bodas de Madeira", seats: 1 },
   { name: "Jao Batista", displayName: "Jao Batista e esposa", table: "Bodas de Madeira", seats: 2 },
   { name: "Isabel", displayName: "Tia Isabel", table: "Bodas de Madeira", seats: 1 },
 
-  // BODAS DE LATÃO OU LÃ
-  { name: "Pastor Max", displayName: "Pastor Max e esposa", table: "Bodas de Latão ou Lã", seats: 2 },
-  { name: "Violeta", displayName: "Violeta e esposo", table: "Bodas de Latão ou Lã", seats: 2 },
-  { name: "Sengo", displayName: "Sengo e esposa", table: "Bodas de Latão ou Lã", seats: 2 },
-  { name: "Maria", displayName: "Maria", table: "Bodas de Latão ou Lã", seats: 1 },
-  { name: "Gabriel", displayName: "Gabriel", table: "Bodas de Latão ou Lã", seats: 1 },
-  { name: "Constancio Cucu", displayName: "Constancio Cucu e esposa", table: "Bodas de Latão ou Lã", seats: 2 },
+  // BODAS DE LATÃO
+  { name: "Maxwel Santos", displayName: "Maxwel Santos e esposa", table: "Bodas de Latão", seats: 2 },
+  { name: "Violeta Bombi", displayName: "Violeta e esposo", table: "Bodas de Latão", seats: 2 },
+  { name: "Felix Sendela Sengo", displayName: "Felix Sengo e esposa", table: "Bodas de Latão", seats: 2 },
+  { name: "Maria Wanzo", displayName: "Maria Wanzo e esposo", table: "Bodas de Latão", seats: 1 },
+  { name: "Constancio Cucu", displayName: "Constancio Cucu e esposa", table: "Bodas de Latão", seats: 2 },
 
   // BODAS DE BARRO
   { name: "Paulino Nhancale", displayName: "Paulino Nhancale e esposa", table: "Bodas de Barro", seats: 2 },
-  { name: "Mindu", displayName: "Mindu e esposa", table: "Bodas de Barro", seats: 2 },
+  { name: "Azarias Mindu", displayName: "Azarias Mindu e esposa", table: "Bodas de Barro", seats: 2 },
   { name: "Victorino Macuacua", displayName: "Victorino Macuacua e esposa", table: "Bodas de Barro", seats: 2 },
-  { name: "Ilidio", displayName: "Ilidio e esposa", table: "Bodas de Barro", seats: 2 },
-  { name: "Edite", displayName: "Edite", table: "Bodas de Barro", seats: 1 },
+  { name: "Ilidio Tembe", displayName: "Ilidio Tembe e esposa", table: "Bodas de Barro", seats: 2 },
+  { name: "Edite ", displayName: "Edite", table: "Bodas de Barro", seats: 1 },
 
   // BODAS DE CERÂMICA
-  { name: "Junior", displayName: "Junior e esposa", table: "Bodas de Cerâmica", seats: 2 },
-  { name: "Enoque", displayName: "Enoque e esposa", table: "Bodas de Cerâmica", seats: 2 },
+  { name: "Zacarias Junior Maoze", displayName: "Zacarias Junior Maoze e esposa", table: "Bodas de Cerâmica", seats: 2 },
+  { name: "Enoque Vasco Mathava", displayName: "Enoque Vasco Mathava e esposa", table: "Bodas de Cerâmica", seats: 2 },
   { name: "Lucas Chiluvane", displayName: "Lucas Chiluvane e esposa", table: "Bodas de Cerâmica", seats: 2 },
   { name: "Flora", displayName: "Flora e esposo", table: "Bodas de Cerâmica", seats: 2 },
-  { name: "Macia", displayName: "Macia e esposa", table: "Bodas de Cerâmica", seats: 2 },
+  { name: "Isaias Macia", displayName: "Isaias Macia e esposa", table: "Bodas de Cerâmica", seats: 2 },
 
   // BODAS DE ESTANHO
-  { name: "Carmelio", displayName: "Carmelio e esposa", table: "Bodas de Estanho", seats: 2 },
-  { name: "Catia", displayName: "Catia e esposo", table: "Bodas de Estanho", seats: 2 },
-  { name: "Madrinha", displayName: "Madrinha e Padrinho", table: "Bodas de Estanho", seats: 2 },
-  { name: "Terezinha", displayName: "Terezinha e esposo", table: "Bodas de Estanho", seats: 2 },
+  { name: "Carmelio Virgilio Libombo", displayName: "Carmelio Libombo e esposa", table: "Bodas de Estanho", seats: 2 },
+  { name: "Catia Libombo", displayName: "Catia Libombo e esposo", table: "Bodas de Estanho", seats: 2 },
+  { name: "Adelia Libombo", displayName: "Adelia Libombo", table: "Bodas de Estanho", seats: 4 },
+  { name: "Terezinha Macuacua", displayName: "Terezinha Macuacua e esposo", table: "Bodas de Estanho", seats: 2 },
 
   // BODAS DE AÇO
   { name: "Angelo Naene", displayName: "Angelo Naene e esposa", table: "Bodas de Aço", seats: 2 },
   { name: "Americo Macamo", displayName: "Americo Macamo e esposa", table: "Bodas de Aço", seats: 2 },
   { name: "Rosita Novele", displayName: "Rosita Novele e esposo", table: "Bodas de Aço", seats: 2 },
-  { name: "Alcino", displayName: "Alcino e esposa", table: "Bodas de Aço", seats: 2 },
+  { name: "Alcino Deve", displayName: "Alcino Deve e esposa", table: "Bodas de Aço", seats: 2 },
   { name: "Mario Saute", displayName: "Mario Saute e esposa", table: "Bodas de Aço", seats: 2 },
 
   // BODAS DE SEDA
   { name: "Litos Caitano", displayName: "Litos Caitano e esposa", table: "Bodas de Seda", seats: 2 },
-  { name: "Anabela", displayName: "Anabela e esposo", table: "Bodas de Seda", seats: 2 },
-  { name: "Ricardina", displayName: "Ricardina", table: "Bodas de Seda", seats: 1 },
-  { name: "Franciosa", displayName: "Franciosa e esposo", table: "Bodas de Seda", seats: 2 },
-  { name: "Eldio", displayName: "Eldio e esposa", table: "Bodas de Seda", seats: 2 },
-  { name: "Mariamo", displayName: "Mariamo", table: "Bodas de Seda", seats: 1 },
+  { name: "Anabela Abner Tchamo", displayName: "Anabela Abner Tchamo e esposo", table: "Bodas de Seda", seats: 2 },
+  { name: "Ricardina Muthemba", displayName: "Ricardina Muthemba", table: "Bodas de Seda", seats: 1 },
+  { name: "Franciosa Fulane", displayName: "Franciosa Fulane e esposo", table: "Bodas de Seda", seats: 2 },
+  { name: "Eldio Mabote", displayName: "Eldio e esposa", table: "Bodas de Seda", seats: 2 },
+  { name: "Mariamo Cuamba", displayName: "Mariamo Cuamba", table: "Bodas de Seda", seats: 1 },
 
   // BODAS DE LINHO
   { name: "Dulce", displayName: "Dulce", table: "Bodas de Linho", seats: 1 },
-  { name: "Itelvina", displayName: "Itelvina", table: "Bodas de Linho", seats: 1 },
+  { name: "Etelvina", displayName: "Etelvina", table: "Bodas de Linho", seats: 1 },
   { name: "Eulalia", displayName: "Eulalia e esposo", table: "Bodas de Linho", seats: 2 },
   { name: "Epifania", displayName: "Epifania e esposo", table: "Bodas de Linho", seats: 2 },
-  { name: "Samima", displayName: "Samima", table: "Bodas de Linho", seats: 1 },
-  { name: "Jonatas", displayName: "Jonatas", table: "Bodas de Linho", seats: 1 },
-  { name: "Daniel", displayName: "Daniel", table: "Bodas de Linho", seats: 1 },
+  { name: "Samima Taju", displayName: "Samima Taju", table: "Bodas de Linho", seats: 1 },
+  { name: "Jonatas Cossa", displayName: "Jonatas Cossa", table: "Bodas de Linho", seats: 1 },
+  { name: "Daniel Mazuze", displayName: "Daniel Mazuze", table: "Bodas de Linho", seats: 1 },
   { name: "Rabeca", displayName: "Rabeca", table: "Bodas de Linho", seats: 1 },
 
   // BODAS DE MARFIM
   { name: "Adelia Cuna", displayName: "Adelia Cuna e esposo", table: "Bodas de Marfim", seats: 2 },
-  { name: "Artur Cuna", displayName: "Artur e esposa", table: "Bodas de Marfim", seats: 2 },
-  { name: "Alvaro Cuna", displayName: "Alvaro e esposa", table: "Bodas de Marfim", seats: 2 },
-  { name: "Edney Cuna", displayName: "Rodney e esposa", table: "Bodas de Marfim", seats: 2 },
-  { name: "Angelica Bulha", displayName: "Angelica", table: "Bodas de Marfim", seats: 1 },
-  { name: "Ilidio Fenias Cuna", displayName: "Papaito", table: "Bodas de Marfim", seats: 1 },
+  { name: "Artur Cuna", displayName: "Artur Cuna e esposa", table: "Bodas de Marfim", seats: 2 },
+  { name: "Alvaro Cuna", displayName: "Alvaro Cuna e esposa", table: "Bodas de Marfim", seats: 2 },
+  { name: "Edney Cuna", displayName: "Edney Cuna e esposa", table: "Bodas de Marfim", seats: 2 },
+  { name: "Angelica Bulha", displayName: "Angelica Bulha", table: "Bodas de Marfim", seats: 1 },
+  { name: "Ilidio Fenias Cuna", displayName: "Ilidio Fenias Cuna", table: "Bodas de Marfim", seats: 1 },
 
   // BODAS DE CRISTAL
-  { name: "Armandinho Cuna", displayName: "Armandinho Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
+  { name: "Acelio Cuna", displayName: "Acelio Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
   { name: "Arsenio Cuna", displayName: "Arsenio Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
-  { name: "Emilia", displayName: "Emilia Cuna", table: "Bodas de Cristal", seats: 1 },
+  { name: "Emilia Cuna", displayName: "Emilia Cuna", table: "Bodas de Cristal", seats: 1 },
   { name: "Aurora Cuna", displayName: "Aurora Cuna e esposo", table: "Bodas de Cristal", seats: 2 },
   { name: "Dalas Cuna", displayName: "Dalas Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
 
   // BODAS DE TURMALINA
   { name: "Erminio Cuna", displayName: "Erminio Cuna", table: "Bodas de Turmalina", seats: 1 },
-  { name: "Pedro", displayName: "Pedro", table: "Bodas de Turmalina", seats: 1 },
+  { name: "Pedro Cuna", displayName: "Pedro Cuna", table: "Bodas de Turmalina", seats: 1 },
 
   // BODAS DE ROSAS
-  { name: "Ermelinda", displayName: "Ermelinda e esposo", table: "Bodas de Rosas", seats: 6 },
+  { name: "Ermelinda Cau", displayName: "Ermelinda Cau e esposo", table: "Bodas de Rosas", seats: 6 },
 
   // BODAS DE TURQUESA
   { name: "Joao Cabral", displayName: "Joao Cabral e esposa", table: "Bodas de Turquesa", seats: 2 },
   { name: "Reginaldo Madede", displayName: "Reginaldo Madede e esposa", table: "Bodas de Turquesa", seats: 2 },
-  { name: "Aidante Malaze", displayName: "Aidante e esposa", table: "Bodas de Turquesa", seats: 2 },
-  { name: "Arsenio Cumbe", displayName: "Arsenio e esposa", table: "Bodas de Turquesa", seats: 2 },
+  { name: "Aidante Malaze", displayName: "Aidante Malaze e esposa", table: "Bodas de Turquesa", seats: 2 },
+  { name: "Arsenio Cumbe", displayName: "Arsenio Cumbe e esposa", table: "Bodas de Turquesa", seats: 2 },
   { name: "Carmelia Sandra", displayName: "Carmelia Sandra e esposo", table: "Bodas de Turquesa", seats: 2 },
 
   // BODAS DE CRETONE
-  { name: "Fernando", displayName: "Fernando e esposa", table: "Bodas de Cretone", seats: 2 },
+  { name: "Fernando Muchanga", displayName: "Fernando Muchanga e esposa", table: "Bodas de Cretone", seats: 2 },
   { name: "Nina", displayName: "Nina e esposo", table: "Bodas de Cretone", seats: 2 },
   { name: "Vania", displayName: "Vania e esposo", table: "Bodas de Cretone", seats: 2 },
   { name: "Joana", displayName: "Joana", table: "Bodas de Cretone", seats: 1 },
-  { name: "Alcinda", displayName: "Alcinda", table: "Bodas de Cretone", seats: 1 },
+  { name: "Alcinda Alaxandre", displayName: "Alcinda Alexandre", table: "Bodas de Cretone", seats: 1 },
 
   // BODAS DE PORCELANA
-  { name: "Americo Macamo", displayName: "Americo Macamo e esposa", table: "Bodas de Porcelana", seats: 6 },
-  { name: "Mateus Titos", displayName: "Mateus e esposa", table: "Bodas de Porcelana", seats: 2 },
+  { name: "Americo Macamo", displayName: "Americo Macamo e esposa", table: "Bodas de Porcelana", seats: 1 },
+  { name: "Mateus Titos", displayName: "Mateus Titos e esposa", table: "Bodas de Porcelana", seats: 2 },
   { name: "Flavia Mate", displayName: "Flavia Mate", table: "Bodas de Porcelana", seats: 1 },
   { name: "Odete Dingane", displayName: "Odete Dingane", table: "Bodas de Porcelana", seats: 1 },
+  { name: "Instituto Industrial e Comercial 7 de Setembo", displayName: "Instituto Industrial e Comercial 7 de Setembo", table: "Bodas de Porcelana", seats: 4 },
 
   // BODAS DE ZIRCÃO
-  { name: "Josue", displayName: "Josue", table: "Bodas de Zircão", seats: 1 },
-  { name: "Vander", displayName: "Vander", table: "Bodas de Zircão", seats: 1 },
-  { name: "Lino", displayName: "Lino e esposa", table: "Bodas de Zircão", seats: 2 },
-  { name: "Fedinho", displayName: "Fedinho e esposa", table: "Bodas de Zircão", seats: 2 },
-  { name: "Edinho", displayName: "Edinho e esposa", table: "Bodas de Zircão", seats: 2 },
-  { name: "Filimao", displayName: "Filimao", table: "Bodas de Zircão", seats: 1 },
-  { name: "Amacio", displayName: "Amacio", table: "Bodas de Zircão", seats: 1 },
+  { name: "Josue Arlindo dos anjos Cuna", displayName: "Josue Cuna", table: "Bodas de Zircão", seats: 1 },
+  { name: "Vander Nhancale", displayName: "Vander Nhancale", table: "Bodas de Zircão", seats: 1 },
+  { name: "Lino Simoes", displayName: "Lino Simoes e esposa", table: "Bodas de Zircão", seats: 2 },
+  { name: "Alfredo Simoes", displayName: "Fedinho e esposa", table: "Bodas de Zircão", seats: 2 },
+  { name: "Eder Marcos Mangave", displayName: "Eder Marcos Mangave e esposa", table: "Bodas de Zircão", seats: 2 },
+  { name: "Inercio Cuna", displayName: "Inercio Cuna", table: "Bodas de Zircão", seats: 1 },
+  { name: "Amacio Cuna", displayName: "Amacio Cuna", table: "Bodas de Zircão", seats: 1 },
 
   // BODAS DE OPALA
-  { name: "Elton", displayName: "Elton e esposa", table: "Bodas de Opala", seats: 2 },
-  { name: "Monica", displayName: "Monica", table: "Bodas de Opala", seats: 1 },
-  { name: "Vina", displayName: "Vina", table: "Bodas de Opala", seats: 1 },
-  { name: "Ivanilson", displayName: "Namorado Ivanilson", table: "Bodas de Opala", seats: 1 },
-  { name: "Melissa", displayName: "Melissa e esposo", table: "Bodas de Opala", seats: 2 },
-  { name: "Gloria", displayName: "Gloria e esposo", table: "Bodas de Opala", seats: 2 },
-  { name: "Nordino", displayName: "Nordino", table: "Bodas de Opala", seats: 1 }
+  { name: "Elton Cuna", displayName: "Elton Cuna e esposa", table: "Bodas de Opala", seats: 2 },
+  { name: "Monica Simoes", displayName: "Monica Simoes", table: "Bodas de Opala", seats: 1 },
+  { name: "Ivanilson", displayName: "Ivanilson e Neide", table: "Bodas de Opala", seats: 1 },
+  { name: "Melissa Cuna", displayName: "Melissa Cuna e esposo", table: "Bodas de Opala", seats: 2 },
+  { name: "Gloria Aurelio Muholovi", displayName: "Gloria Aurelio Muholovi e esposo", table: "Bodas de Opala", seats: 2 },
+  { name: "Nordino", displayName: "Nordino", table: "Bodas de Opala", seats: 1 },
+
+  // BODAS DE Flores
+  { name: "Gil Alface", displayName: "Gil Alface e esposa", table: "Bodas de Flores", seats: 2 },
+  { name: "Paula Caetano", displayName: "Paula Caetano", table: "Bodas de Flores", seats: 1 },
+  { name: "Paula Vaz", displayName: "Paula Vaz", table: "Bodas de Flores", seats: 1 },
+  { name: "Ines", displayName: "Ines e esposo", table: "Bodas de Flores", seats: 2 },
+  { name: "Angela", displayName: "Angela", table: "Bodas de Flores", seats: 2 },
+  { name: "Elisa Dimande", displayName: "Elisa Dimande", table: "Bodas de Flores", seats: 1 },
+  { name: "Julieta Chambisse", displayName: "Julieta Chambisse  e esposo", table: "Bodas de Flores", seats: 1 }
+
+
+
+
 ];
 
 // ==========================================

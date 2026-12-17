@@ -14,8 +14,9 @@ const guests = [
   { name: "Martina Cuna", displayName: "Martina Cuna e esposo", table: "Bodas de Papel", seats: 2 },
   { name: "Natercia Cuna", displayName: "Natercia Cuna e esposo", table: "Bodas de Papel", seats: 2 },
   { name: "Arao Cuna", displayName: "Arao Cuna e esposa", table: "Bodas de Papel", seats: 2 },
-  { name: "Angelica Cuna", displayName: "Angelica Cuna", table: "Bodas de Papel", seats: 1 },
   { name: "Benigna Cuna", displayName: "Benigna Cuna", table: "Bodas de Papel", seats: 1 },
+  { name: "Angelica Cuna", displayName: "Angelica Cuna", table: "Bodas de Papel", seats: 2 },
+
 
   // BODAS DE OURO
   { name: "Lurdes Alface", displayName: "Lurdes Alface e esposo", table: "Bodas de Ouro", seats: 2 },
@@ -33,7 +34,8 @@ const guests = [
 
   // BODAS DE PERFUME
   { name: "Antony Fortunato", displayName: "Antony Fortunato e esposa", table: "Bodas de Perfume", seats: 2 },
-  { name: "Paulo Tenente", displayName: "Paulo Tenente e esposa", table: "Bodas de Perfume", seats: 2 },
+  { name: "Paulo Tenente", displayName: "Paulo Tenente", table: "Bodas de Perfume", seats: 1 },
+  { name: "Crimildo Gregorio", displayName: "Crimildo Gregorio", table: "Bodas de Perfume", seats: 1 },
   { name: "Delbio Anselmo Zandamela", displayName: "Delbio Anselmo Zandamela e esposa", table: "Bodas de Perfume", seats: 2 },
   { name: "Gratendo ", displayName: "Gratendo e esposa", table: "Bodas de Perfume", seats: 2 },
   { name: "Juan Miguel ", displayName: "Juan Miguel", table: "Bodas de Perfume", seats: 2 },
@@ -104,8 +106,8 @@ const guests = [
   { name: "Artur Cuna", displayName: "Artur Cuna e esposa", table: "Bodas de Marfim", seats: 2 },
   { name: "Alvaro Cuna", displayName: "Alvaro Cuna e esposa", table: "Bodas de Marfim", seats: 2 },
   { name: "Edney Cuna", displayName: "Edney Cuna e esposa", table: "Bodas de Marfim", seats: 2 },
-  { name: "Angelica Bulha", displayName: "Angelica Bulha", table: "Bodas de Marfim", seats: 1 },
-  { name: "Ilidio Fenias Cuna", displayName: "Ilidio Fenias Cuna", table: "Bodas de Marfim", seats: 1 },
+  { name: "Ermelinda Cau", displayName: "Ermelinda Cau e esposo", table: "Bodas de Marfim", seats: 2 },
+
 
   // BODAS DE CRISTAL
   { name: "Acelio Cuna", displayName: "Acelio Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
@@ -113,13 +115,21 @@ const guests = [
   { name: "Emilia Cuna", displayName: "Emilia Cuna", table: "Bodas de Cristal", seats: 1 },
   { name: "Aurora Cuna", displayName: "Aurora Cuna e esposo", table: "Bodas de Cristal", seats: 2 },
   { name: "Dalas Cuna", displayName: "Dalas Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
+  { name: "Angelica Bulha", displayName: "Angelica Bulha", table: "Bodas de Cristal", seats: 1 },
 
   // BODAS DE TURMALINA
   { name: "Erminio Cuna", displayName: "Erminio Cuna", table: "Bodas de Turmalina", seats: 1 },
   { name: "Pedro Cuna", displayName: "Pedro Cuna", table: "Bodas de Turmalina", seats: 1 },
+  { name: "Ilidio Fenias Cuna", displayName: "Ilidio Fenias Cuna", table: "Bodas de Turmalina", seats: 1 },
 
   // BODAS DE ROSAS
-  { name: "Ermelinda Cau", displayName: "Ermelinda Cau e esposo", table: "Bodas de Rosas", seats: 6 },
+  { name: "Almeida Guilunde", displayName: "Almeida Guilunde e esposo", table: "Bodas de Rosas", seats: 2 },
+  { name: "Ermelinda Cau", displayName: "Ermelinda Cau e esposo", table: "Bodas de Rosas", seats: 2 },
+  { name: "Alberto Niquice", displayName: "Alberto Niquice e esposa", table: "Bodas de Rosas", seats: 2 },
+  { name: "Regina Dimande", displayName: "Regina Dimande e esposo", table: "Bodas de Rosas", seats: 2 },
+  { name: "Elisete Machava", displayName: "Elisete Machava", table: "Bodas de Rosas", seats: 1 },
+  { name: "Claudete Fernandes", displayName: "Claudete Fernandes e esposo", table: "Bodas de Rosas", seats: 2 },
+
 
   // BODAS DE TURQUESA
   { name: "Joao Cabral", displayName: "Joao Cabral e esposa", table: "Bodas de Turquesa", seats: 2 },

@@ -169,6 +169,14 @@ const guests = [
   { name: "Gloria Aurelio Muholovi", displayName: "Gloria Aurelio Muholovi e esposo", table: "Bodas de Opala", seats: 2 },
   { name: "Nordino", displayName: "Nordino", table: "Bodas de Opala", seats: 1 },
 
+    // BODAS DE crisoprasio
+  { name: "Edvaldo", displayName: "Edvaldo", table: "Bodas de Crisoprasio", seats: 1 },
+  { name: "Wilson", displayName: "Wilson", table: "Bodas de Crisoprasio", seats: 1},
+  { name: "Sharon", displayName: "Sharon", table: "Bodas de Crisoprasio", seats: 1 },
+  { name: "Abdul", displayName: "Abdul", table: "Bodas de Crisoprasio", seats: 1 },
+  { name: "Ibraimo", displayName: "Ibraimo", table: "Bodas de Crisoprasio", seats: 1 },
+  { name: "Jose", displayName: "Jose", table: "Bodas de Crisoprasio", seats: 1 },
+
   // BODAS DE Flores
   { name: "Gil Alface", displayName: "Gil Alface e esposa", table: "Bodas de Flores", seats: 2 },
   { name: "Paula Caetano", displayName: "Paula Caetano", table: "Bodas de Flores", seats: 1 },

@@ -133,7 +133,6 @@ const guests = [
 
   // BODAS DE ROSAS
   { name: "Almeida Guilunde", displayName: "Almeida Guilunde e esposo", table: "Bodas de Rosas", seats: 2 },
-  { name: "Ermelinda Cau", displayName: "Ermelinda Cau e esposo", table: "Bodas de Rosas", seats: 2 },
   { name: "Alberto Niquice", displayName: "Alberto Niquice e esposa", table: "Bodas de Rosas", seats: 2 },
   { name: "Regina Dimande", displayName: "Regina Dimande e esposo", table: "Bodas de Rosas", seats: 2 },
   { name: "Elisete Machava", displayName: "Elisete Machava", table: "Bodas de Rosas", seats: 1 },

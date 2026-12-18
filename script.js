@@ -121,6 +121,15 @@ const guests = [
   { name: "Erminio Cuna", displayName: "Erminio Cuna", table: "Bodas de Turmalina", seats: 1 },
   { name: "Pedro Cuna", displayName: "Pedro Cuna", table: "Bodas de Turmalina", seats: 1 },
   { name: "Ilidio Fenias Cuna", displayName: "Ilidio Fenias Cuna", table: "Bodas de Turmalina", seats: 1 },
+  { name: "Anselmo Cuna ", displayName: "Anselmo Cuna e esposa ", table: "Bodas de Turmalina", seats: 2 },
+   { name: "Anita Armando Cuna ", displayName: "Anita Armando Cuna ", table: "Bodas de Turmalina", seats: 1 },
+   { name: "Pedro Cuna", displayName: "Pedro Cuna", table: "Bodas de Turmalina", seats: 1 },
+   { name: "Lianda Cuna ", displayName: "Lianda Cuna ", table: "Bodas de Turmalina", seats: 1 },
+   { name: "Bento", displayName: "Bento e Esposa", table: "Bodas de Turmalina", seats: 2 },
+   
+   
+   
+   
 
   // BODAS DE ROSAS
   { name: "Almeida Guilunde", displayName: "Almeida Guilunde e esposo", table: "Bodas de Rosas", seats: 2 },

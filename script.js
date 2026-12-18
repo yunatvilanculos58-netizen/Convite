@@ -124,7 +124,7 @@ const guests = [
   { name: "Anselmo Cuna ", displayName: "Anselmo Cuna e esposa ", table: "Bodas de Turmalina", seats: 2 },
    { name: "Anita Armando Cuna ", displayName: "Anita Armando Cuna ", table: "Bodas de Turmalina", seats: 1 },
    { name: "Lianda Cuna ", displayName: "Lianda Cuna ", table: "Bodas de Turmalina", seats: 1 },
-   { name: "Bento", displayName: "Bento e Esposa", table: "Bodas de Turmalina", seats: 2 },
+   { name: "Arlindo Alexandre", displayName: "Arlindo Alexandre e Esposa", table: "Bodas de Turmalina", seats: 2 },
    { name: "Anita Filimao Cuna ", displayName: "Anita Filimao Cuna ", table: "Bodas de Turmalina", seats: 1 },
    
    
@@ -152,6 +152,7 @@ const guests = [
   { name: "Vania", displayName: "Vania e esposo", table: "Bodas de Cretone", seats: 2 },
   { name: "Joana", displayName: "Joana", table: "Bodas de Cretone", seats: 1 },
   { name: "Alcinda Alaxandre", displayName: "Alcinda Alexandre", table: "Bodas de Cretone", seats: 1 },
+   { name: "Bento", displayName: "Bento e esposa", table: "Bodas de Cretone", seats: 2 },
 
   // BODAS DE PORCELANA
   { name: "Americo Macamo", displayName: "Americo Macamo e esposa", table: "Bodas de Porcelana", seats: 1 },

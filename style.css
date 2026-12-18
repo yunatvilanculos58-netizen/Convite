@@ -970,3 +970,15 @@ footer {
     color: #a7834f;
 }
 
+.special-message h3{
+    font-family: "Allura", cursive !important;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.25;
+}
+
+.personal-message h3{
+     font-family: "Allura", cursive !important;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.25;

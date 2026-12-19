@@ -88,7 +88,7 @@ const guests = [
   { name: "Anabela Abner Tchamo", displayName: "Anabela Abner Tchamo e esposo", table: "Bodas de Seda", seats: 2 },
   { name: "Ricardina Muthemba", displayName: "Ricardina Muthemba", table: "Bodas de Seda", seats: 1 },
   { name: "Franciosa Fulane", displayName: "Franciosa Fulane e esposo", table: "Bodas de Seda", seats: 2 },
-  { name: "Eldio Mabote", displayName: "Eldio e esposa", table: "Bodas de Seda", seats: 2 },
+  { name: "Elsio Bauazi", displayName: "Elsio Bauazi e esposa", table: "Bodas de Seda", seats: 2 },
   { name: "Mariamo Cuamba", displayName: "Mariamo Cuamba", table: "Bodas de Seda", seats: 1 },
 
   // BODAS DE LINHO

@@ -114,7 +114,7 @@ const guests = [
   { name: "Arsenio Cuna", displayName: "Arsenio Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
   { name: "Emilia Cuna", displayName: "Emilia Cuna", table: "Bodas de Cristal", seats: 1 },
   { name: "Aurora Cuna", displayName: "Aurora Cuna e esposo", table: "Bodas de Cristal", seats: 2 },
-  { name: "Dalas Cuna", displayName: "Dalas Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
+  { name: "Benedito Cuna", displayName: "Benedito Cuna e esposa", table: "Bodas de Cristal", seats: 2 },
   { name: "Angelica Bulha", displayName: "Angelica Bulha", table: "Bodas de Cristal", seats: 1 },
 
   // BODAS DE TURMALINA

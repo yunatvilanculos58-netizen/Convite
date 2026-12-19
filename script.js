@@ -58,7 +58,7 @@ const guests = [
 
   // BODAS DE BARRO
   { name: "Paulino Nhancale", displayName: "Paulino Nhancale e esposa", table: "Bodas de Barro", seats: 2 },
-  { name: "Azarias Mindu", displayName: "Azarias Mindu e esposa", table: "Bodas de Barro", seats: 2 },
+  { name: "Elias Azarias Mindu", displayName: "Elias Azarias Mindu e esposa", table: "Bodas de Barro", seats: 2 },
   { name: "Victorino Macuacua", displayName: "Victorino Macuacua e esposa", table: "Bodas de Barro", seats: 2 },
   { name: "Ilidio Tembe", displayName: "Ilidio Tembe e esposa", table: "Bodas de Barro", seats: 2 },
   { name: "Edite ", displayName: "Edite", table: "Bodas de Barro", seats: 1 },
@@ -84,7 +84,7 @@ const guests = [
   { name: "Mario Saute", displayName: "Mario Saute e esposa", table: "Bodas de Aço", seats: 2 },
 
   // BODAS DE SEDA
-  { name: "Litos Caitano", displayName: "Litos Caitano e esposa", table: "Bodas de Seda", seats: 2 },
+  { name: "Lito Caetano", displayName: "Litos Caitano e esposa", table: "Bodas de Seda", seats: 2 },
   { name: "Anabela Abner Tchamo", displayName: "Anabela Abner Tchamo e esposo", table: "Bodas de Seda", seats: 2 },
   { name: "Ricardina Muthemba", displayName: "Ricardina Muthemba", table: "Bodas de Seda", seats: 1 },
   { name: "Franciosa Fulane", displayName: "Franciosa Fulane e esposo", table: "Bodas de Seda", seats: 2 },

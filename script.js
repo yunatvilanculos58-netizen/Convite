@@ -45,7 +45,7 @@ const guests = [
   { name: "Mama Atalia", displayName: "Mama Atalia e acompanhante", table: "Bodas de Madeira", seats: 2 },
   { name: "Almina", displayName: "Tia Almina", table: "Bodas de Madeira", seats: 1 },
   { name: "Pascualina", displayName: "Pascualina", table: "Bodas de Madeira", seats: 1 },
-  { name: "Cristina Chongo", displayName: "Cristina Chongo e esposo", table: "Bodas de Madeira", seats: 1 },
+  { name: "Cristina Lambo", displayName: "Cristina Lambo e esposo", table: "Bodas de Madeira", seats: 1 },
   { name: "Jao Batista", displayName: "Jao Batista e esposa", table: "Bodas de Madeira", seats: 2 },
   { name: "Isabel", displayName: "Tia Isabel", table: "Bodas de Madeira", seats: 1 },
 

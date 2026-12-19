@@ -54,7 +54,7 @@ const guests = [
   { name: "Violeta Bombi", displayName: "Violeta e esposo", table: "Bodas de Latão", seats: 2 },
   { name: "Felix Sendela Sengo", displayName: "Felix Sengo e esposa", table: "Bodas de Latão", seats: 2 },
   { name: "Maria Wanzo", displayName: "Maria Wanzo e esposo", table: "Bodas de Latão", seats: 1 },
-  { name: "Constancio Cucu", displayName: "Constancio Cucu e esposa", table: "Bodas de Latão", seats: 2 },
+  { name: "Constancio Cuco", displayName: "Constancio Cuco e esposa", table: "Bodas de Latão", seats: 2 },
 
   // BODAS DE BARRO
   { name: "Paulino Nhancale", displayName: "Paulino Nhancale e esposa", table: "Bodas de Barro", seats: 2 },
